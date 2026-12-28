@@ -6,5 +6,11 @@
     "memory": "8gb",
     "storage": "32gb"
   },
-  "postCreateCommand": "bash scripts/prepare-emuly-2core.sh"
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "26"
+    },
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "postCreateCommand": "bash scripts/prepare-emuly-2core.sh && corepack enable && corepack prepare pnpm@12.8.1 --activate"
 }
