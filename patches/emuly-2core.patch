@@ -16,3 +16,6 @@ diff --git a/lib/github/github.ts b/lib/github/github.ts
 + * Android emulator performance may be too slow; this profile is for controlled testing.
  export const PHONE_MACHINE: Machine = { name: "standardLinux32gb", display_name: "4-core", cpus: 4, memory_in_bytes: 16 * 1024 ** 3 };
  const STANDARD_MACHINES: Machine[] = [PHONE_MACHINE];
+@@ -92,1 +92,1 @@
+-export const PHONE_MACHINE: Machine = { name: "standardLinux32gb", display_name: "4-core", cpus: 4, memory_in_bytes: 16 * 1024 ** 3 };
++export const PHONE_MACHINE: Machine = { name: "basicLinux32gb", display_name: "2-core", cpus: 2, memory_in_bytes: 8 * 1024 ** 3 };
