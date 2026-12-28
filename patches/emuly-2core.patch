@@ -1,0 +1,19 @@
+diff --git a/.devcontainer/phone/devcontainer.json b/.devcontainer/phone/devcontainer.json
+--- a/.devcontainer/phone/devcontainer.json
++++ b/.devcontainer/phone/devcontainer.json
+@@
+-  // The emulator needs the 4-core machine (PHONE_MACHINE in lib/github.ts).
+-  "hostRequirements": { "cpus": 4, "memory": "16gb", "storage": "32gb" },
++  // Experimental 2-core profile. Performance is not guaranteed.
++  "hostRequirements": { "cpus": 2, "memory": "8gb", "storage": "32gb" },
+diff --git a/lib/github/github.ts b/lib/github/github.ts
+--- a/lib/github/github.ts
++++ b/lib/github/github.ts
+@@
+- * Every phone uses 4 cores, 16 GB RAM and 32 GB storage. Free and Pro personal accounts only
+- * offer 2-core and 4-core machines, and the emulator is too slow on 2 cores (measured 2026-10-30).
++ * Experimental profile: 2 cores, 8 GB RAM and 32 GB storage.
++ * Android emulator performance may be too slow; this profile is for controlled testing.
+@@
+-export const PHONE_MACHINE: Machine = { name: "standardLinux32gb", display_name: "4-core", cpus: 4, memory_in_bytes: 16 * 1024 ** 3 };
++export const PHONE_MACHINE: Machine = { name: "basicLinux32gb", display_name: "2-core", cpus: 2, memory_in_bytes: 8 * 1024 ** 3 };
